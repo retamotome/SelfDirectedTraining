@@ -1,4 +1,4 @@
-# Lesson 02: Business Requirement Definition  <br>商業需求定義  
+# Business Requirement Definition  <br>商業需求定義  
 
 [![Software Engineering](../img/sw_cover.png)](../README.md)  
 

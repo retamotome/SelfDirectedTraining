@@ -1,4 +1,4 @@
-# Lesson 01: Agile and Software Engineering  <br>敏捷與軟體工程全覽  
+# Agile and Software Engineering  <br>敏捷與軟體工程全覽  
 
 [![Software Engineering](../img/sw_cover.png)](../README.md)  
 
