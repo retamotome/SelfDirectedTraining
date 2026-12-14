@@ -2,12 +2,12 @@
 
 [![職場江湖](./img/Corporate.png)](../../Management/README.md)  
 
+# 課程內容  
+
 ## 登場人物
 
 ▶ [技術幕僚成員角色與說明](https://github.com/retamotome/retamotome/blob/main/reference/CharacterBible.md)  
 
-
-# 課程內容
 
 ## 伯樂 × 千里馬 攻防三部曲  
 
