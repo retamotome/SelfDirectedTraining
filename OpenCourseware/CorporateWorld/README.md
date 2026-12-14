@@ -9,9 +9,11 @@
 ▶ [技術幕僚成員角色與說明](https://github.com/retamotome/retamotome/blob/main/reference/CharacterBible.md)  
 
 
-## 伯樂 × 千里馬 攻防三部曲  
+## 伯樂 × 千里馬 攻防三部曲   
 
-| Video 影片 | Description 說明 | Date 日期 |
+兵法 × 星盤 雙軌策略解析
+
+| Series 系列 | Description 說明 | Date 日期 |
 |:----|:----------|:--|
 | <a href="" target="_blank"><image src="img/2027-01-10.png" width="200"></a> | 首部曲：傳產「自己人」權力攻防<br>主管試探忠誠，部屬如何不站隊也不被邊緣化 |  |
 | <a href="" target="_blank"><image src="img/2027-02-10.png" width="200"></a> | 二部曲：外商「自己人」避雷攻防<br>主管算計戰功，部屬如何不交心也不踩政治紅線 |  |

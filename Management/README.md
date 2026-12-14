@@ -9,9 +9,9 @@ Insights into software management, risk control, cybersecurity governance, and p
 
 ## Corporate World｜職場江湖
 
-| Course 課程 | Description 說明 | 
+| Series 系列 | Description 說明 | 
 |:-----|:-------|
-| <a href="../OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="../OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](../OpenCourseware/CorporateWorld/README.md)<br>●　伯樂 × 千里馬 攻防三部曲｜傳產、外商、獨立軍師｜兵法 × 星盤 雙軌策略解析<br> ☑️ Chinese  |  
+| <a href="../OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="../OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](../OpenCourseware/CorporateWorld/README.md)<br>●　伯樂 × 千里馬 攻防三部曲｜傳產、外商、獨立軍師｜兵法 × 星盤 雙軌策略解析<br> ☑️ Chinese Only  |  
 
 ## Team Management｜團隊管理  
 
@@ -33,7 +33,7 @@ Insights into software management, risk control, cybersecurity governance, and p
 
 | Video 影片 | Description 說明 | Date 日期 |
 |:----|:----------|:--|
-| <a href="2024-11-11_AI-Risk-Management/README.md" target="_blank"><image src="2024-11-11_AI-Risk-Management/img/Thumbnail.png" width="200"></a>   | [AI 風險管理（法律篇）<br>AI Risk Management (Legal Perspective) ](2024-11-11_AI-Risk-Management/README.md)<br>企業導入 AI 前一定要知道的法律重點｜一般使用者也千萬別踩雷！<br> Essential Legal Considerations Before Enterprise AI Adoption｜Key Pitfalls General Users Must Avoid!<br> ☑️ Chinese| 2024-11-11 |
+| <a href="2024-11-11_AI-Risk-Management/README.md" target="_blank"><image src="2024-11-11_AI-Risk-Management/img/Thumbnail.png" width="200"></a>   | [AI 風險管理（法律篇）<br>AI Risk Management (Legal Perspective) ](2024-11-11_AI-Risk-Management/README.md)<br>企業導入 AI 前一定要知道的法律重點｜一般使用者也千萬別踩雷！<br> Essential Legal Considerations Before Enterprise AI Adoption｜Key Pitfalls General Users Must Avoid!<br> ☑️ Chinese Only | 2024-11-11 |
 
 ---
 
