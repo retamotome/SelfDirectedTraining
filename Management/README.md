@@ -7,6 +7,12 @@
 Insights into software management, risk control, cybersecurity governance, and project management—helping you grasp the key principles of management and governance.  
 分享軟體管理、風險控管、資安治理與專案管理的知識與實務心得，帶你深入探索管理與治理的核心要點。  
 
+## Corporate World｜職場江湖
+
+| Course 課程 | Description 說明 | 
+|:-----|:-------|
+| <a href="../OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="../OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](../OpenCourseware/CorporateWorld/README.md)<br>●　伯樂 × 千里馬 攻防三部曲<br> ☑️ Chinese  |  
+
 ## Team Management｜團隊管理  
 
 | Video 影片 | Description 說明 | Date 日期 |
