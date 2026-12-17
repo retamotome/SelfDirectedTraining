@@ -49,6 +49,18 @@ Exploring software development through practical tips, key concepts, and knowled
 |:----|:----------|:--|
 | <a href="2025-05-07_ExtremelyCleanCode/README.md" target="_blank"><image src="2025-05-07_ExtremelyCleanCode/img/Thumbnail.png" width="200"></a>   | [Extremely Clean Code<br>極致精煉程式碼的範例](2025-05-07_ExtremelyCleanCode/README.md)<br>Code Beyond AI’s Reach<br>AI 無法超越的程式碼<br>Extremely Clean Code is an art. Discard everything unnecessary and handle it in an extremely refined way.<br>Extremely Clean Code 是一門藝術。捨棄沒有必要的一切事物，以極緻精煉的方式來處理。<br> ☑️ English ☑️ Chinese   |2025-05-07|  
 
+
+---
+
+
+## Test Engineering｜測試工程   
+
+| Video 影片 | Description 說明 | Date 日期 |
+|:----|:----------|:--|
+| <a href="../OpenCourseware/SystemDesignPhilosophy/2026-10-23.md" target="_blank"><image src="../OpenCourseware/SystemDesignPhilosophy/img/2026-10-23.png" width="200"></a> | 從奇門遁甲到決策工程學（一）<br>[將古代謀略模型轉化為可驗證的 Adaptive Decision Framework](../OpenCourseware/SystemDesignPhilosophy/2026-10-23.md)<br> ☑️ Chinese | 2026-10-23 |
+| <a href="../OpenCourseware/SystemDesignPhilosophy/2026-11-30.md" target="_blank"><image src="../OpenCourseware/SystemDesignPhilosophy/img/2026-11-30.png" width="200"></a> | 從奇門遁甲到決策工程學（二）<br>[從控制理論到自我進化決策架構](../OpenCourseware/SystemDesignPhilosophy/2026-11-30.md)<br> ☑️ Chinese | 2026-11-30 |
+
+
 ---
 
 ## License｜授權條款
