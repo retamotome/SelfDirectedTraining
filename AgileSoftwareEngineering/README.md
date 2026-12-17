@@ -27,7 +27,7 @@ Sharing knowledge in software engineering—covering process design, management 
 
 ---
 
-## System Design｜系統設計
+### System Design｜系統設計
 
 | Guidance 指南 | Description 說明 | 
 |:-----|:-------|
@@ -40,7 +40,7 @@ Sharing knowledge in software engineering—covering process design, management 
 ---
 
 
-## Software Development｜軟體開發  
+### Software Development｜軟體開發  
 
 探索軟體開發的技巧、觀念與知識分享，帶你掌握實務精華，拓展開發思維。  
 Exploring software development through practical tips, key concepts, and knowledge sharing—helping you master essential skills and broaden your development mindset.  
