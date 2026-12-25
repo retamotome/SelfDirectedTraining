@@ -25,7 +25,7 @@ Decoding how traditional and multinational managers evaluate "insiders," how pro
 
 | Series 系列 | Description 說明 | Date 日期 |
 |:----|:----------|:--|
-| <a href="" target="_blank"><image src="img/2027-01-10.png" width="200"></a> | 首部曲：傳產「自己人」權力攻防<br>主管試探忠誠，部屬如何不站隊也不被邊緣化 |  |
+| <a href="2026-12-25.md" target="_blank"><image src="img/2026-12-25.png" width="200"></a> | [首部曲：傳產「自己人」權力攻防](2026-12-25.md)<br>主管試探忠誠，部屬如何不站隊也不被邊緣化 | 2026-12-25 |
 | <a href="" target="_blank"><image src="img/2027-02-10.png" width="200"></a> | 二部曲：外商「自己人」避雷攻防<br>主管算計戰功，部屬如何不交心也不踩政治紅線 |  |
 | <a href="" target="_blank"><image src="img/2027-03-10.png" width="200"></a> | 最終曲：無法收編的獨立軍師<br>不靠官僚與人情，主管如何借力高級幕僚 |  |
    
